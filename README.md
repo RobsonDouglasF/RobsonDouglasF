@@ -33,7 +33,7 @@
 ### 📊 Estatísticas
 
 <div align="left">
-  <img src="https://streak-stats.demolab.com/?user=RobsonDouglasF&locale=pt_BR&hide_border=false&background=0D1117&sideDates=FFFFFF%2C8B949E&currStreakLabel=22D3EE" height="195" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=RobsonDouglasF&locale=pt_BR&background=0D1117&border=30363D&stroke=22D3EE&ring=22D3EE&fire=F97316&currStreakNum=FFFFFF&currStreakLabel=22D3EE&currStreakSub=8B949E&sideNums=FFFFFF&sideLabels=E5E7EB&dates=8B949E&hide_border=false" height="195" alt="GitHub Streak" />
 </div>
 
 ### 🛠️ Tecnologias
