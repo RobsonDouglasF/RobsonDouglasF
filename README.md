@@ -1,40 +1,42 @@
-<p align="left">Olá, sou Robson Douglas.<br><br>Estou cursando Análise e Desenvolvimento de Sistemas (ADS) com foco em desenvolvimento frontend. Atualmente, estou aprofundando meus conhecimentos em React, JavaScript, TypeScript, HTML, CSS e Tailwind, visando criar interfaces web eficientes e responsivas.<br><br>Após concluir meus estudos de Front-End pretendo seguir aprendendo tambem o Back-End para expandir minha expertise em desenvolvimento de aplicações completas e me tornar Full-Stack.<br><br>Estou sempre em busca de novos desafios e oportunidades de aprendizado.</p>
+<h1 align="left">Olá 👋, sou Robson Douglas</h1>
 
-###
+<p align="left">
+  Desenvolvedor Full Stack em formação, cursando o último período de Análise e
+  Desenvolvimento de Sistemas (ADS) na FAESA. Fiz a transição de carreira da
+  Logística para a Tecnologia e hoje construo aplicações web completas, do
+  front-end ao banco de dados.
+</p>
 
-<p align="left">Estatisticas:</p>
+- 🌐 **Portfólio:** https://portifolio-delta-three-74.vercel.app/
+- 🎓 ADS - FAESA (conclusão 2026)
+- 🚚 Background em Logística | Buscando oportunidade como Dev Júnior
 
-###
+### 🚀 Sobre mim
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RobsonDouglasF&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RobsonDouglasF&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+<p align="left">
+  Comecei pelo Front-end com JavaScript e React, e avancei para o Back-end com
+  Node.js e Express. Já coloquei em produção um sistema full stack de controle
+  financeiro com MySQL e desenvolvi uma API REST completa para anúncios de
+  veículos, com autenticação JWT, upload de imagens e favoritos.
+</p>
 
-###
+<p align="left">
+  Sou proativo, curioso e gosto de resolver problemas. Busco minha primeira
+  oportunidade como desenvolvedor júnior para aprender com devs experientes e
+  crescer junto com a equipe.
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RobsonDouglasF&radius=16&theme=react&area=true&order=5&hide_border=false&hide_title=false" height="200" alt="activity-graph graph"  />
-</div>
+<a href="https://portifolio-delta-three-74.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/static/v1?message=Portf%C3%B3lio&logo=googlechrome&label=&color=06B6D4&logoColor=white&style=for-the-badge" height="30" alt="portfolio" />
+</a>
 
-###
+### 📊 Estatísticas
 
 <div align="left">
-  <a href="https://www.instagram.com/robsondouglasf/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="instagram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/robsondouglas/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="linkedin logo"  />
-  </a>
-  <a href="Robsondouglasf@outlook.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="microsoft-outlook logo"  />
-  </a>
-  <a href="wa.me/27998007812" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="whatsapp logo"  />
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=RobsonDouglasF&locale=pt_BR&hide_border=false&background=0D1117&sideDates=FFFFFF%2C8B949E&currStreakLabel=22D3EE" height="195" alt="GitHub Streak" />
 </div>
 
-###
+### 🛠️ Tecnologias
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
@@ -43,6 +45,14 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
@@ -50,4 +60,19 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
 </div>
 
-###
+### 📫 Vamos conversar?
+
+<div align="left">
+  <a href="https://www.linkedin.com/in/robsondouglas/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="30" alt="linkedin logo"  />
+  </a>
+  <a href="https://wa.me/5527998007812" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&style=for-the-badge" height="30" alt="whatsapp logo"  />
+  </a>
+  <a href="mailto:Robsondouglasf@outlook.com">
+    <img src="https://img.shields.io/static/v1?message=Outlook&logo=microsoft-outlook&label=&color=0078D4&logoColor=white&style=for-the-badge" height="30" alt="microsoft-outlook logo"  />
+  </a>
+  <a href="https://www.instagram.com/robsondouglasf/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="30" alt="instagram logo"  />
+  </a>
+</div>
